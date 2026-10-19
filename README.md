@@ -10,6 +10,7 @@ Website oficial desenvolvido para o estúdio **Édipo Pimentel Estética Automot
 
 - **Identidade Visual Autêntica:** Paleta de cores em Cinza Titânio / Studio (`#7d8084`) e Preto Profundo (`#000000`), sem os efeitos neon artificiais de IA.
 - **Réplica do Cartão de Visitas Oficial:** Seção com o monograma clássico entrelaçado "ED", divisória elegante e dados de contato oficiais.
+- **Aplicação de PPF Frontal:** Especialização técnica e curso profissional concluído em Curitiba - PR em Paint Protection Film automotivo (blindagem física autorregenerativa contra pedras e detritos).
 - **Fotografia Real de Detalhamento:** Imagens reais de alta resolução para vitrificação cerâmica, polimento técnico, lavagem snow foam, faróis e higienização interna.
 - **Scroll Mobile Otimizado:** Correção total de overflow lateral (`overflow-x: hidden`), eliminando qualquer travamento ou arrasto de cantos da tela em smartphones.
 - **Simulador de Orçamento Interativo:**
