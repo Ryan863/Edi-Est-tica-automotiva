@@ -450,3 +450,5 @@ const EDIApp = (() => {
     showToast
   };
 })();
+
+/* v2 */

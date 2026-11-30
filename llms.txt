@@ -38,3 +38,4 @@
 - Carrossel multimídia com suporte a gestos touch/swipe e controles para desktop
 - Imagens otimizadas com Lazy Loading para máxima performance (Core Web Vitals)
 - Proteção anti-spam via honeypot e rate-limiting
+
