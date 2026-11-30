@@ -59,5 +59,5 @@ Acesse em: `http://localhost:8099`
 - **Responsável:** Édipo Pimentel
 - **WhatsApp:** [(49) 9.8844-9865](https://wa.me/5549988449865)
 - **E-mail:** [edipopimentel0307@yahoo.com](mailto:edipopimentel0307@yahoo.com)
-- **Endereço:** Rua Luiza Piovesan Martini, 50 - Loteamento Trevisan, Bairro São Jorge - Herval d'Oeste - SC, 89610-000
-- **Google Maps:** [Abrir no Google Maps](https://maps.google.com/?q=Rua+Luiza+Piovesan+Martini,+50,+Herval+d%27Oeste+-+SC)
+- **Endereço:** Rua da Independência, 260 - Herval d'Oeste - SC
+- **Google Maps:** [Abrir no Google Maps](https://maps.google.com/?q=Rua+da+Independ%C3%AAncia,+260,+Herval+d%27Oeste+-+SC)

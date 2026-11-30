@@ -11,9 +11,9 @@ const EDIApp = (() => {
     whatsappNumber: '5549988449865', // (49) 9.8844-9865
     businessName: 'Édipo Pimentel Estética Automotiva',
     email: 'edipopimentel0307@yahoo.com',
-    address: "Rua Luiza Piovesan Martini, 50 - Loteamento Trevisan, Bairro São Jorge - Herval d'Oeste - SC, 89610-000",
-    mapsUrl: "https://maps.google.com/?q=Rua+Luiza+Piovesan+Martini,+50,+Herval+d%27Oeste+-+SC",
-    wazeUrl: "https://waze.com/ul?q=Rua+Luiza+Piovesan+Martini+50+Herval+d+Oeste",
+    address: "Rua da Independência, 260 - Herval d'Oeste - SC",
+    mapsUrl: "https://maps.google.com/?q=Rua+da+Independ%C3%AAncia,+260,+Herval+d%27Oeste+-+SC",
+    wazeUrl: "https://waze.com/ul?q=Rua+da+Independencia+260+Herval+d+Oeste",
     rateLimitCooldownMs: 2500 // Proteção contra múltiplos cliques
   };
 
